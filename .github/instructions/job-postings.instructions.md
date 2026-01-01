@@ -68,6 +68,12 @@ Clear instructions on the application process:
 - Application deadline (if applicable)
 - Expected timeline for hiring process
 
+## File Naming Convention
+
+- **All .md file names must be lowercase** - use hyphens to separate words
+- Use descriptive names that indicate the role: `senior-data-engineer-python-spark.md`
+- Avoid special characters or spaces in file names
+
 ## Writing Guidelines
 
 ### Inclusive Language

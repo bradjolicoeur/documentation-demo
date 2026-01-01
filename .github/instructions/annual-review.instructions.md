@@ -33,6 +33,10 @@ annual-reviews/
 3. Manager writes the performance-review incorporating insights from both documents
 4. The performance review should reference specific points from the self-review where appropriate and address any gaps between self-assessment and manager observations
 
+### File Naming Convention
+- **All .md file names must be lowercase** - use hyphens to separate words
+- Follow the standard naming: `self-review.md`, `manager-notes.md`, `performance-review.md`
+
 ## Document Structure
 
 Each annual performance review should include:

@@ -49,8 +49,9 @@ Each ADR should follow this standard format:
 
 - Use sequential numbering: ADR-001, ADR-002, etc.
 - File names should match the ADR number: `adr-001-decision-title.md`
-- Use lowercase and hyphens for file names
+- **All .md file names must be lowercase** - use hyphens to separate words
 - Group related ADRs by prefixing with category if needed
+- Update the ADR index in `readme.md` when adding new ADRs
 
 ## Status Management
 
