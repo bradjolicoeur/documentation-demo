@@ -106,6 +106,12 @@ What specific, measurable goals should the employee work toward in the coming ye
 - Protect sensitive personal information
 - Focus on professional performance, not personal matters
 - Maintain appropriate professional boundaries
+- **Do not cross-reference other employees by name** in manager notes or performance reviews
+  - Use generic terms like "senior engineer," "another team member," or "a colleague" instead of specific names
+  - This prevents unintentional disclosure of other employees' performance information
+  - Keeps feedback focused on the individual being reviewed without comparisons to specific peers
+- **Do not include information from other employees' reviews** that could reveal confidential details
+- Each review should stand alone without requiring knowledge of other employees' performance
 
 ## Rating Scale (if applicable)
 When using performance ratings, use a consistent scale such as:
