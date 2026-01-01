@@ -21,6 +21,7 @@ All content is for demonstration and template purposes only.
 - Use markdown formatting with proper headings
 - Include dates and decision makers when relevant
 - Keep technical terminology accurate but accessible
+- When creating new ADRs, update the README.md index in the architectual-decision-records folder
 
 ### Performance Reviews
 - Maintain a constructive and professional tone
